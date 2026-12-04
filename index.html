@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GitHub Profile Finder</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <!-- Do not rename or remove any id below. The tests use these ids. -->
+    <div id="app">
+      <h1>GitHub Profile Finder</h1>
+
+      <label for="search">GitHub username</label>
+      <input id="search" type="text" placeholder="e.g. torvalds" autocomplete="off" />
+
+      <p id="status" role="status"></p>
+
+      <section id="profile" hidden></section>
+
+      <h2>Top repositories</h2>
+      <ul id="repo-list"></ul>
+    </div>
+  </body>
+</html>
